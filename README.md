@@ -18,7 +18,7 @@
 
 https://github.com/user-attachments/assets/3a638223-72e1-4cd9-b117-b781804c58f1
 
-Play the 30-second demo with sound. The conversation is fictional.
+Press **Play**, then click the **speaker icon** to hear the narration. The conversation is fictional.
 
 [Download captions](https://github.com/rekusissu/photo-trail-for-messenger/raw/refs/heads/main/film/Photo-Trail.srt) · [Download video](https://github.com/rekusissu/photo-trail-for-messenger/raw/refs/heads/main/film/Photo-Trail.mp4)
 
