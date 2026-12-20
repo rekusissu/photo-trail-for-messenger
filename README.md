@@ -16,13 +16,11 @@
 
 ## See it in action
 
-<p align="center">
-  <a href="https://github.com/rekusissu/photo-trail-for-messenger/raw/refs/heads/main/film/Photo-Trail.mp4"><img src="film/preview.gif" width="704" alt="30-second animated demonstration of Photo Trail finding the chat around a sunset photo"></a>
-</p>
+https://github.com/user-attachments/assets/3a638223-72e1-4cd9-b117-b781804c58f1
 
-**[Download the full video with sound](https://github.com/rekusissu/photo-trail-for-messenger/raw/refs/heads/main/film/Photo-Trail.mp4)** (MP4, 30 seconds, 8.2 MB) · [Download captions](https://github.com/rekusissu/photo-trail-for-messenger/raw/refs/heads/main/film/Photo-Trail.srt)
+Play the 30-second demo with sound. The conversation is fictional.
 
-The preview above is silent. The video uses a fictional conversation.
+[Download captions](https://github.com/rekusissu/photo-trail-for-messenger/raw/refs/heads/main/film/Photo-Trail.srt) · [Download video](https://github.com/rekusissu/photo-trail-for-messenger/raw/refs/heads/main/film/Photo-Trail.mp4)
 
 ## How to use it
 
