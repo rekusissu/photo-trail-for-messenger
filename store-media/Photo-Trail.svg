@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+<defs>
+ <linearGradient id="night" x2=".85" y2="1"><stop stop-color="#154e67"/><stop offset=".5" stop-color="#08283f"/><stop offset="1" stop-color="#031323"/></linearGradient>
+ <linearGradient id="frost" x2=".8" y2="1"><stop stop-color="#d8ffff"/><stop offset=".53" stop-color="#68f3ff"/><stop offset="1" stop-color="#00bcd7"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="126" height="126" rx="31" fill="url(#night)" stroke="#67dbea" stroke-opacity=".58" stroke-width="2"/>
+<path d="M68 30H39Q24 30 24 45V78Q24 90 36 92V107L58 92H89Q104 92 104 77V64" fill="none" stroke="url(#frost)" stroke-linecap="round" stroke-linejoin="round" stroke-width="9"/>
+<circle cx="46" cy="50" r="7.2" fill="#fff"/>
+<path d="m27 84 20-19q5-5 10 0l12 12 12-11q5-5 10 0l12 12q0 14-17 14H38Z" fill="url(#frost)"/>
+<path d="M69 58 104 23M80 23H104V47" fill="none" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="10"/>
+</svg>

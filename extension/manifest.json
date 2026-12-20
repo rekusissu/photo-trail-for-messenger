@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "Photo Trail for Messenger",
+  "version": "1.10.1",
+  "description": "Choose Show in chat on an open Messenger photo or use the arrow on a thumbnail to find its original message.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.facebook.com/messages/*",
+        "https://facebook.com/messages/*",
+        "https://www.facebook.com/messenger_media/*",
+        "https://facebook.com/messenger_media/*",
+        "https://www.messenger.com/*",
+        "https://messenger.com/*"
+      ],
+      "js": [
+        "trail.js"
+      ],
+      "world": "MAIN",
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {
+    "16": "icons/photo-trail-16.png",
+    "24": "icons/photo-trail-24.png",
+    "32": "icons/photo-trail-32.png",
+    "48": "icons/photo-trail-48.png",
+    "64": "icons/photo-trail-64.png",
+    "128": "icons/photo-trail-128.png"
+  }
+}

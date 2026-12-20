@@ -1,0 +1,51 @@
+1
+00:00:00,250 --> 00:00:01,450
+You found the photo.
+
+2
+00:00:01,450 --> 00:00:03,450
+But where was that sunset taken?
+
+3
+00:00:03,750 --> 00:00:05,500
+You know the answer’s in the chat.
+
+4
+00:00:05,500 --> 00:00:07,220
+What do you even search for?
+
+5
+00:00:07,550 --> 00:00:09,520
+And how far back do you scroll?
+
+6
+00:00:10,000 --> 00:00:12,400
+Meet Photo Trail for Messenger.
+
+7
+00:00:12,780 --> 00:00:15,950
+On your computer, open the photo in Shared media.
+
+8
+00:00:16,430 --> 00:00:18,050
+Click Show in chat.
+
+9
+00:00:18,620 --> 00:00:20,050
+There’s the original message.
+
+10
+00:00:20,050 --> 00:00:21,920
+And right below it, the answer.
+
+11
+00:00:22,220 --> 00:00:24,850
+The little lookout, just past the bridge.
+
+12
+00:00:25,340 --> 00:00:27,080
+Which photo would you go back to?
+
+13
+00:00:27,080 --> 00:00:29,700
+Tell us in the comments.
