@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="334" height="66" viewBox="0 0 334 66" role="img" aria-label="Download Photo Trail ZIP for Chrome and Edge">
+  <rect x="1" y="1" width="332" height="64" rx="17" fill="#85f5ff" stroke="#1691aa" stroke-width="2"/>
+  <g fill="none" stroke="#08283f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M35 18v21m-9-9 9 9 9-9M20 40v6q0 3 3 3h24q3 0 3-3v-6"/>
+  </g>
+  <g fill="#08283f" font-family="Segoe UI,Arial,sans-serif">
+    <text x="68" y="30" font-weight="700" font-size="20">Download Photo Trail</text>
+    <text x="69" y="50" font-size="14">Chrome &amp; Edge  ·  Extension ZIP</text>
+  </g>
+</svg>

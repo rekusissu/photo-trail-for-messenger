@@ -6,9 +6,23 @@
 
 **Jump from a shared photo to the message where it was sent.** Photo Trail adds a **Show in chat** button to Messenger’s desktop photo viewer so you can read the conversation around a photo without remembering what to search for.
 
-[Watch the 30-second explainer](film/Photo-Trail.mp4) · [Download captions](film/Photo-Trail.srt) · [Try the offline demo](#offline-demo)
+<p align="center">
+  <a href="https://github.com/rekusissu/photo-trail-for-messenger/raw/refs/heads/main/downloads/Photo-Trail.zip"><img src="store-media/download.svg" width="334" alt="Download Photo Trail for Chrome and Edge (ZIP)"></a>
+</p>
 
-![Show in chat in a simulated Messenger photo viewer](store-media/screenshot-2-1280x800.png)
+<p align="center">
+  <a href="#install-from-github">Installation guide</a> · <a href="https://github.com/rekusissu/photo-trail-for-messenger/raw/refs/heads/main/downloads/Photo-Trail.zip">Direct ZIP download</a> · <a href="#offline-demo">Offline demo</a>
+</p>
+
+## See it in action
+
+<p align="center">
+  <a href="https://github.com/rekusissu/photo-trail-for-messenger/raw/refs/heads/main/film/Photo-Trail.mp4"><img src="film/preview.gif" width="704" alt="30-second animated demonstration of Photo Trail finding the chat around a sunset photo"></a>
+</p>
+
+**[Download the full video with sound](https://github.com/rekusissu/photo-trail-for-messenger/raw/refs/heads/main/film/Photo-Trail.mp4)** (MP4, 30 seconds, 8.2 MB) · [Download captions](https://github.com/rekusissu/photo-trail-for-messenger/raw/refs/heads/main/film/Photo-Trail.srt)
+
+The preview above is silent. The video uses a fictional conversation.
 
 ## How to use it
 
@@ -26,7 +40,7 @@ Photo Trail highlights the original message when it finds a match. If several ph
 
 ## Install from GitHub
 
-1. Choose **Code → Download ZIP** on this repository and extract the archive. You can also clone the repository.
+1. [Download Photo Trail](https://github.com/rekusissu/photo-trail-for-messenger/raw/refs/heads/main/downloads/Photo-Trail.zip) and extract the ZIP to a folder you plan to keep.
 2. Open `chrome://extensions/` in Chrome or `edge://extensions/` in Edge.
 3. Enable **Developer mode** and select **Load unpacked**.
 4. Select the [extension](extension/) folder containing [manifest.json](extension/manifest.json).
@@ -36,7 +50,7 @@ Keep the folder in place while the extension is installed. To update, replace th
 
 ## Offline demo
 
-Open [Demo.html](Demo.html) locally after downloading the repository. Choose the sunset photo and click **Show in chat** to discover where it was taken. The demo uses fictional messages and simulates Messenger navigation. It works without a Facebook login.
+For the demo, choose **Code → Download ZIP** on GitHub, extract the full repository, and open [Demo.html](Demo.html). The smaller extension ZIP contains only the files needed to install Photo Trail. Choose the sunset photo and click **Show in chat** to discover where it was taken. The demo uses fictional messages and simulates Messenger navigation. It works without a Facebook login.
 
 ## How it works
 
